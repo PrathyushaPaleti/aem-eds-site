@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p24103-e71623.adobeaemcloud.com/bin/franklin.delivery/prathyushapaleti/aem-eds-site/main"
+    type: "markup"
+    suffix: ".html"
